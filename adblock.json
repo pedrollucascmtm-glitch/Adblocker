@@ -1,0 +1,12 @@
+{
+  "name": "AdBlock",
+  "version": "1.0.0",
+  "description": "Bloqueador de anúncios",
+  "enabled": true,
+  "blockedDomains": [
+    "ads.spotify.com",
+    "adclick.g.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "pagead2.googlesyndication.com"
+  ]
+}
